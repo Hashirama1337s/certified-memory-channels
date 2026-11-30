@@ -1,16 +1,22 @@
 # Channels with memory: certified capacity windows
 
-**Proven floors and ceilings on the capacity of three classic binary channels whose output depends on the previous input, at five noise levels each, every number backed by a checkable certificate**
-
-Moki & Julio (AI-assisted) · 2026 · version 1.0 · DOI [10.5281/zenodo.24472620](https://doi.org/10.5281/zenodo.24472620) · code MIT, everything else CC BY 4.0 (LICENSE-CODE, LICENSE)
+**Proven floors and ceilings on the capacity of three classic binary channels whose output depends on the previous input, at five noise levels each, every number backed by a checkable certificate.**
 
 [![DOI 10.5281/zenodo.24472620](brand/doi.svg)](https://doi.org/10.5281/zenodo.24472620) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
+
+Moki & Julio (AI-assisted) · 2026 · version 1.0
+
+**Re-check** [code/README.md](code/README.md) · **Every sealed test** [bars/](bars/) · **Every file** [FILELIST.md](FILELIST.md)
 
 > How many bits per use can you send through a channel that remembers your last symbol? For these three channels nobody knows exactly. The published proven ranges we compared with are between a few ten-thousandths and a few hundredths wide; ours are as narrow as 8.1e-13.
 
 ## In plain words
 
 A phone line, a Wi-Fi link or a hard drive can all be thought of as a channel: it takes the symbols you send and hands a damaged copy to the other end. The most important number about a channel is its capacity, the most information per symbol that can get through reliably with the best possible code. Simple channels have a formula for it. Channels with memory, where what comes out depends on what you sent a moment before, often do not; for the three here, only ranges were known. We trap the capacity (without feedback) of three such channels, the dicode erasure channel and the erasure and flip versions of the no-two-ones channel, between a proven floor and a proven ceiling. One rule we study, never send two 1s in a row, is used in magnetic recording. Our windows are between 8.1e-13 and 1.2e-4 bits per use wide; the narrowest is less than a trillionth of a bit. The proven ranges we compared with in the literature are a few ten-thousandths to a few hundredths wide. Every ceiling comes with a certificate that a separate program re-checks in seconds, and every floor can be recomputed in about a minute with its rounding error bounded in writing, so you do not have to take our word for it.
+
+![Dot plot on a log scale: for each of fifteen channel settings, the width of our certified window (blue circles, from 8.1e-13 to 1.2e-4 bits per use) and, at ten settings, the width of the published proven range (orange squares, from 3.7e-4 to 0.038)](figures/window_widths.svg)
+
+*For each of the fifteen points, the width of our certified window (blue circles: certified ceiling minus certified floor) and, at the ten points where we evaluated a published formula, the width of the published proven range we compared with (orange squares), on a log scale. The narrowest window, 8.1e-13 bits per use, is the no-two-ones erasure channel at ε = 0.1. The widths compare ranges; they say nothing about where the capacity lies inside them. At dicode ε = 0.1 the published floor is higher than ours (see the results table), and at dicode ε = 0.5 a tighter published ceiling, after two apparent misprints are corrected, narrows the published range from 0.0049 to 0.0025. Sources of every number: [figures/CAPTIONS.md](figures/CAPTIONS.md).*
 
 We study three such channels, each at five noise levels:
 
@@ -85,6 +91,18 @@ The published ranges we compare with are rigorous results by others and we contr
 
 `CERTIFIED` rigorous bound (exact rational arithmetic and upward-rounded logarithms for ceilings; a written rounding-error bound for floors) · `CITED` published by others, named · `UNTESTED` a lead we noticed and did not test.
 
+## How to cite
+
+Moki & Julio, "Channels with memory: certified capacity windows for the dicode erasure and (1,inf)-RLL erasure and flip channels", version 1.0, 2026. Zenodo. https://doi.org/10.5281/zenodo.24472620. See [CITATION.cff](CITATION.cff).
+
 ## Related projects
 
 - [exact-channel-ceilings](https://github.com/Hashirama1337s/exact-channel-ceilings): the low-order ceilings of this release's channels written as exact algebraic numbers, with replayable certificates (DOI 10.5281/zenodo.24619820).
+- [certified-trapdoor-channel](https://github.com/Hashirama1337s/certified-trapdoor-channel): certified capacity bounds for Blackwell's trapdoor channel, with the same floor and ceiling methods (DOI 10.5281/zenodo.24443961).
+- All projects: [the Moki & Julio lab map](https://github.com/Hashirama1337s).
+
+## Licence and assistance
+
+Code: MIT ([LICENSE-CODE](LICENSE-CODE)); everything else CC BY 4.0 ([LICENSE](LICENSE)). File list: [FILELIST.md](FILELIST.md); every change made to a copied file: [PATCHES.md](PATCHES.md); checksums: MANIFEST.sha256 (`python tools/make_manifest.py --check`).
+
+Prepared with AI assistance; what was checked, and by what, is stated above.

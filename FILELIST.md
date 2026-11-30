@@ -8,7 +8,7 @@ Every file in this package: what it is for, where it came from in the working fo
 and whether it was changed on the way ("yes": see PATCHES.md), copied byte for byte ("no"), compressed with gzip from the
 certified file ("gzip"), or written for this release ("new"). `MANIFEST.sha256` holds the checksum of every file listed here.
 
-359 files listed here, plus `MANIFEST.sha256` itself.
+362 files listed here, plus `MANIFEST.sha256` itself.
 
 | file | purpose | source | changed |
 |---|---|---|---|
@@ -63,6 +63,9 @@ certified file ("gzip"), or written for this release ("new"). `MANIFEST.sha256` 
 | `code/controls.py` | program | atlas/seats/design-1/engine/ | yes |
 | `code/lead_tamper.py` | program | atlas/run_atlas1a/ | no |
 | `code/trapcommon.py` | program | certified-trapdoor-channel release, code/floor/ | no |
+| `figures/CAPTIONS.md` | what each figure shows, and the source of every plotted number | new | new |
+| `figures/make_figures.py` | figure script (code) | new | new |
+| `figures/window_widths.svg` | front-page figure | new | new |
 | `floors/laws/dec_1-10_m4.txt` | floor input law | atlas/seats/design-1/laws/ | no |
 | `floors/laws/dec_1-4_m4.txt` | floor input law | atlas/seats/design-1/laws/ | no |
 | `floors/laws/dec_3-4_m4.txt` | floor input law | atlas/seats/design-1/laws/ | no |
