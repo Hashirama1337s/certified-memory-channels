@@ -19,7 +19,7 @@ gunzip -k ../certificates/cert_rllbec_1-2_k12.json.gz
 python atlas_verify_ub.py ../certificates/cert_rllbec_1-2_k12.json
 ```
 Prints the channel, the order k, the number of allowed input windows, the claimed ceiling and `RESULT: PASS` if no input window
-beats the prediction table by more than the claimed value. Exit code 0 on PASS, 1 otherwise. The order-11 file
+exceeds the prediction table by more than the claimed value. Exit code 0 on PASS, 1 otherwise. The order-11 file
 `cert_dec_1-10_k11.json` takes about 20 s and 3 GB; the others take a few seconds.
 
 Certificate names: `cert_<channel>_<noise>_k<order>.json`, channels `dec` (dicode erasure), `rllbec` (no-two-ones erasure),
