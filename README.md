@@ -12,7 +12,34 @@ Moki & Julio (AI-assisted) · 2026 · version 1.0
 
 > How many bits per use can you send through a channel that remembers your last symbol? For these three channels nobody knows exactly. The published proven ranges we compared with are between a few ten-thousandths and a few hundredths wide; ours are as narrow as 8.1e-13.
 
+## At a glance
+
+| | |
+|---|---|
+| **What we found** | Certified floors and ceilings for three classic channels, each at five noise levels: fifteen windows, the narrowest under a trillionth of a bit wide. |
+| **How sure we are** | Certified. A separate program re-checks every ceiling exactly; the floors assume standard computer rounding. Not yet reviewed by a human expert. |
+| **Still open** | Where the capacity lies inside each window, and any other noise level. |
+
 ## In plain words
+
+**The question.** A phone line or a hard drive hands the other end a damaged copy of what you send. Its capacity is the most information per symbol that can get through reliably. When the output depends on what you sent a moment before, there is often no formula. How much can three classic channels of this kind carry?
+
+**The analogy.** How much can a suitcase hold? Pack it one clever way and count: that is a floor. Show that no packing can hold more: that is a ceiling. The answer is trapped between them, even though nobody has found the best packing.
+
+**The surprise.** Both methods were already standard. Pushed hard, with every number checked, they nearly meet: at the best point the gap is 8.1e-13 bits.
+
+**What nobody knew.** The exact capacities of these channels are not known. The published proven ranges we compared with were a few ten-thousandths to a few hundredths of a bit wide.
+
+**Where we are.** Fifteen certified windows, all consistent with every published proven range we list. At one point the published floor is higher than ours. Of seven sealed tests, 2 held, 4 failed and 1 was void; every certificate stayed valid.
+
+**Why it matters.** Each capacity is pinned between two numbers anyone can re-check. On one channel, the ceilings also show that it helps by at least a certain amount when the sender can hear what arrives.
+
+**Magic-trick line.** One way of sending and one table of guesses trap an unknown number in a window thinner than a trillionth of a bit.
+
+**Ceiling line.** Fifteen points only, and we do not claim that our ways of sending are the best possible.
+
+<details>
+<summary><b>The longer story: credits, exact numbers and every miss</b></summary>
 
 **The question.** A phone line, a Wi-Fi link or a hard drive is a **channel**: it takes the symbols you send and hands a damaged copy to the other end. Its **capacity** (here without feedback) is the most information per symbol that can get through reliably with the best possible code. Simple channels have a formula for it. Channels with **memory**, where what comes out depends on what you sent a moment before, often do not. We take three classic ones, described below the figure: how many bits per use can each of them carry?
 
@@ -29,6 +56,8 @@ Moki & Julio (AI-assisted) · 2026 · version 1.0
 **Magic-trick line.** One explicit way of sending and one table of guesses about the output trap a capacity nobody knows exactly inside a window less than a trillionth of a bit wide.
 
 **Ceiling line.** Fifteen noise levels only; the windows do not say where the capacity lies inside them; our inputs and tables are not claimed to be the best possible; the floors assume correctly rounded IEEE arithmetic.
+
+</details>
 
 If you want to build on this, re-check one ceiling in about five seconds: `gunzip -k certificates/cert_rllbec_1-2_k12.json.gz`, then `python code/atlas_verify_ub.py certificates/cert_rllbec_1-2_k12.json` prints `CERTIFIED: C <= 0.393198484526823` and `RESULT: PASS`.
 
