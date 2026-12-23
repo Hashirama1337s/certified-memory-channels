@@ -2,6 +2,8 @@
 
 **Proven floors and ceilings on the capacity of three classic binary channels whose output depends on the previous input, at five noise levels each, every number backed by a checkable certificate.**
 
+![Channels that remember: Three classic channels remember your last symbol. How much can they carry? 15 windows, certified: three channels, five noise levels.](brand/header.svg)
+
 [![DOI 10.5281/zenodo.24472620](brand/doi.svg)](https://doi.org/10.5281/zenodo.24472620) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
 Moki & Julio (AI-assisted) · 2026 · version 1.0
